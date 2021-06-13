@@ -10,7 +10,7 @@
 7. Demo
 ***
 1. Motivation & Goal
-<img width="584" alt="1" src="https://user-images.githubusercontent.com/67234937/121767964-8a414b80-cb96-11eb-9c47-9bc63612268c.PNG">
+* <img width="584" alt="1" src="https://user-images.githubusercontent.com/67234937/121767964-8a414b80-cb96-11eb-9c47-9bc63612268c.PNG">
 
 2. Proposed System
 * Image Capture
